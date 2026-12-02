@@ -9,10 +9,9 @@ title-block-banner: true
 - **Warsaw, Poland (18-23 Jul 2027)**. [33rd International Cartographic Conference (ICC 2027)](https://icc2027.org/).
 - **Palexpo, Geneva, Switzerland (21-24 Jun 2027)**. [AI for Good Global Summit 2027](https://2027summit.aiforgood.itu.int/).
 - **Castellón, Spain (15-16 Dec 2026)**. NRG project meeting.
-- **Barcelona, Spain (2-5 Dec 2026)**. [SpaceSUITE project meeting](https://www.spacesuite-project.eu/).
 
 ## Past trips/events
-
+- **Barcelona, Spain (2-4 Dec 2026)**. [SpaceSUITE project meeting](https://www.spacesuite-project.eu/).
 - **Castellón, Spain (16-17 Oct 2026)**. [GeoMundus 2026](http://geomundus.com/) conference.
 - **Almaty, Kazakhstan (3-9 Oct 2026)**. [EDUC-WIDE Science Diplomacy](https://educalliance.eu/news) mission. Site visit to [Al-Farabi Kazakh National University](https://farabi.university/?lang=en), [Satbayev University](https://satbayev.university/en), and [Abai Kazakh National Pedagogical University](https://abai.university/en).  
 - **Tartu, Estonia (16-19 Jun 2026)**. [AGILE 2026](https://www.agile-online.org/) conference.
