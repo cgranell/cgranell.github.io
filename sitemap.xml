@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cgranell.github.io/research/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.418Z</lastmod>
+    <loc>https://cgranell.github.io/index.html</loc>
+    <lastmod>2026-12-23T07:54:22.895Z</lastmod>
   </url>
   <url>
     <loc>https://cgranell.github.io/papers/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.418Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cgranell.github.io/outreach/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.418Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cgranell.github.io/teaching/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.420Z</lastmod>
+    <lastmod>2026-12-23T07:54:22.896Z</lastmod>
   </url>
   <url>
     <loc>https://cgranell.github.io/teaching/repro-agile/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.420Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cgranell.github.io/teaching/data-science/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.420Z</lastmod>
+    <lastmod>2026-12-23T07:54:22.897Z</lastmod>
   </url>
   <url>
     <loc>https://cgranell.github.io/teaching/repro-practices/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.421Z</lastmod>
+    <lastmod>2026-12-23T07:54:22.898Z</lastmod>
   </url>
   <url>
     <loc>https://cgranell.github.io/extras/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.410Z</lastmod>
+    <lastmod>2026-12-23T07:54:22.882Z</lastmod>
   </url>
   <url>
-    <loc>https://cgranell.github.io/index.html</loc>
-    <lastmod>2026-12-07T14:06:20.418Z</lastmod>
+    <loc>https://cgranell.github.io/research/index.html</loc>
+    <lastmod>2026-12-23T07:54:22.896Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cgranell.github.io/teaching/data-science/index.html</loc>
+    <lastmod>2026-12-23T07:54:22.897Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cgranell.github.io/teaching/index.html</loc>
+    <lastmod>2026-12-23T07:54:22.897Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cgranell.github.io/outreach/index.html</loc>
+    <lastmod>2026-12-23T07:54:22.895Z</lastmod>
   </url>
 </urlset>
